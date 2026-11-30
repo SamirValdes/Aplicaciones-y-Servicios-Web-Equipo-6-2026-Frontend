@@ -10,6 +10,7 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 export class Shell {
   readonly menu = [
     { ruta: '/estudiantes', etiqueta: 'Estudiantes' },
+    { ruta: '/mascotas', etiqueta: 'Mascotas' },
     { ruta: '/productos', etiqueta: 'Productos' },
     { ruta: '/personas', etiqueta: 'Personas' },
   ];
